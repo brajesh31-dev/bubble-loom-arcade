@@ -1,0 +1,7 @@
+{
+  "levels":[
+    {"id":"crossing","name":"Quiet Crossing","description":"Two crossing clusters of glass bubbles.","board":19506,"generator":[5,10]},
+    {"id":"frame","name":"Pearl Frame","description":"A complete pearlescent border around four quiet cells.","board":63903,"generator":[0,3,12,15]},
+    {"id":"weave","name":"Tidal Weave","description":"A denser asymmetrical plate with four quiet gaps.","board":31167,"generator":[0,2,5,8,11,14]}
+  ]
+}
