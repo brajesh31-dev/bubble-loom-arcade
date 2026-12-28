@@ -1,0 +1,11 @@
+# Original patterns and theme inspiration
+
+The official [Global Game Jam 2025 retrospective](https://globalgamejam.org/news/thanks-making-ggj-2025-best-one-yet), published January 30, 2025, confirms that the year's theme was Bubble. Bubble Loom Arcade uses only the broad theme as conceptual inspiration for a silent glass board exercise. No participant game pages, entries, source, artwork, screenshots, sound, datasets, official branding or competition materials are used. The project is independently authored and does not claim to be a jam submission, participant result, award or affiliate.
+
+The generic self-and-orthogonal-neighbor Boolean toggle rule is mathematical XOR. All source code, exact 4×4 starting masks, descriptive names, optional hint algorithm implementation, local catalogue, text and visual composition are independently authored for this prototype. The game does not reproduce a participant's design, story, music, hook, code or assets.
+
+The starting patterns were deliberately constructed from the quiet board using authored zero-based activation lists. Quiet Crossing [5,10] gives mask19506 and six present cells. Pearl Frame [0,3,12,15] gives mask63903 with twelve present cells. Tidal Weave [0,2,5,8,11,14] gives mask31167 with twelve present cells. The exact masks are fixed local JSON, and the model validates each by replaying its generator. Independent exhaustive parity tests establish the respective minimum lengths 2,4,6. These are deterministic invented puzzle states, not datasets drawn from any other game.
+
+The decorative SVG is an original abstract glass plate with original vector gradients, circles, highlights and frame. It is not actual gameplay output or official art. The playable board is built from stable native buttons and independently authored CSS radial-gradient spheres, inner rims, pearlescent shine and quiet recessed states. No external image, font, sprite package, background music, audio clip or protected media is included. The game is intentionally silent, untimed and offline after local catalogue loading.
+
+A source reference is a thematic citation only; the project does not implement the actual event's entry format or claim participation. No separate software reuse license is granted by this source preview.
