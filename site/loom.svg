@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 470" role="img" aria-labelledby="title">
+<title id="title">Original luminous pearl glass bubbles on a geometric midnight teal plate</title>
+<defs>
+<radialGradient id="pearl" cx=".32" cy=".27" r=".78"><stop offset="0" stop-color="#fff9e7"/><stop offset=".21" stop-color="#dcefe8"/><stop offset=".45" stop-color="#92d2c7"/><stop offset=".7" stop-color="#6c9b9f"/><stop offset=".9" stop-color="#385b69"/><stop offset="1" stop-color="#1d3c46"/></radialGradient>
+<radialGradient id="quiet" cx=".42" cy=".35" r=".72"><stop offset="0" stop-color="#1b484f"/><stop offset=".72" stop-color="#123238"/><stop offset="1" stop-color="#456369"/></radialGradient>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e4c4f"/><stop offset="1" stop-color="#102d36"/></linearGradient>
+<g id="orb"><circle cy="4" r="39" fill="#071b22" opacity=".6"/><circle r="38" fill="url(#pearl)" stroke="#a6ddd7" stroke-width="1.5"/><circle r="31" fill="none" stroke="#f5ede1" stroke-opacity=".65"/><path d="M-25-10a30 30 0 0 1 31-20" fill="none" stroke="#fff9eb" stroke-width="4" stroke-linecap="round"/><path d="M15 25q14-8 16-23" fill="none" stroke="#f6a592" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="-15" cy="-15" rx="10" ry="6" fill="#fffef0" opacity=".84" transform="rotate(-32)"/></g>
+<g id="off"><circle cy="4" r="38" fill="#071b22" opacity=".55"/><circle r="37" fill="url(#quiet)" stroke="#628184" stroke-width="1.5"/><circle r="30" fill="none" stroke="#8bb5aa" stroke-opacity=".38"/><circle r="3" fill="#79a9aa"/></g>
+</defs>
+<g transform="translate(132 30) rotate(-6 190 200)">
+<rect x="9" y="12" width="394" height="394" rx="22" fill="#041a20" opacity=".7"/>
+<rect width="394" height="394" rx="22" fill="url(#plate)" stroke="#7d9c94" stroke-width="2"/>
+<rect x="14" y="14" width="366" height="366" rx="14" fill="none" stroke="#a9c5b2" stroke-opacity=".45"/>
+<path d="M22 27h350M22 368h350" stroke="#c3d5c0" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<g transform="translate(63 64)"><use href="#off"/></g><g transform="translate(152 64)"><use href="#orb"/></g><g transform="translate(241 64)"><use href="#orb"/></g><g transform="translate(330 64)"><use href="#off"/></g>
+<g transform="translate(63 153)"><use href="#orb"/></g><g transform="translate(152 153)"><use href="#orb"/></g><g transform="translate(241 153)"><use href="#off"/></g><g transform="translate(330 153)"><use href="#orb"/></g>
+<g transform="translate(63 242)"><use href="#orb"/></g><g transform="translate(152 242)"><use href="#off"/></g><g transform="translate(241 242)"><use href="#off"/></g><g transform="translate(330 242)"><use href="#orb"/></g>
+<g transform="translate(63 331)"><use href="#off"/></g><g transform="translate(152 331)"><use href="#orb"/></g><g transform="translate(241 331)"><use href="#orb"/></g><g transform="translate(330 331)"><use href="#off"/></g>
+<circle cx="25" cy="25" r="4" fill="#d6ab8c"/><circle cx="369" cy="369" r="4" fill="#d6ab8c"/>
+</g>
+<path d="M75 110h42m-21-21v42M530 369h42m-21-21v42" stroke="#efa18d" stroke-width="1.5" fill="none"/>
+<g fill="#9ac8bf" font-family="Georgia,serif" font-size="15"><text x="128" y="457">GLASS / 016</text><text x="461" y="26">QUIET PLATE</text></g>
+</svg>
