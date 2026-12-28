@@ -1,0 +1,13 @@
+# Accessible quiet play
+
+The skip link leads to the puzzle heading; the pattern select and Undo, Reset, Hint and Retry controls are native with visible names. The board is a group of sixteen stable native buttons with descriptive accessible names specifying one-based row, column and bubble state. The pressed state indicates actual bubble present, not focus. A visible compact coordinate and symbol (filled or hollow circle) supplement the glass colors. Quiet cells remain actionable because toggling a quiet cell may be necessary to solve the puzzle.
+
+The board is one roving tab stop. Arrows move focus without modifying state and clamp at the edges; Home/End move to row ends, Ctrl+Home/End global ends. Space or Enter uses actual native button activation. Pointer and touch activate the same move. Selecting or navigating updates attributes on stable button elements rather than replacing them, preserving focus and enabling subtle state transitions. A visible focus outline identifies navigation independently from active bubble color.
+
+The move count and remaining bubble count are presented as large text and an announced status. The optional hint has a textual exact minimum and suggested coordinate, while a dashed coral outline highlights that button. Requesting a hint does not move the board or automatically change focus; the suggestion is stale after a move, undo or reset and is cleared. The game can be played without hints and without time pressure.
+
+On a solved board the native buttons are disabled, tab stops removed, and focus moves to Undo, while a textual win receipt explains the next actions. Native disabled activation cannot make an additional move. Undo or Reset reopens the puzzle. The history note states retained undo depth and that undo changes the path count. Invalid local catalogue data shows an explicit Retry action rather than an undecidable board.
+
+The board scales to four equal columns at narrow widths with visible numeric coordinates, minimum native button size and no document overflow. Artwork is decorative and separate from the current board. Reduced-motion preference disables animations/transitions. There is no timer, flashing, strobing, sound or rapidly changing stimulus. The prepared real-browser fixture covers keyboard focus and moves, clickable/touch solves, win lock, undo and reset, exact hint state, appearance differences, reduced motion and no overflow at four viewport widths in both motion settings.
+
+No exhaustive assistive-technology, contrast, zoom, forced-colors or conformance certification has been performed at candidate stage. If any interaction is difficult, report the pattern, coordinate, exact control and browser; no personal details are necessary.
