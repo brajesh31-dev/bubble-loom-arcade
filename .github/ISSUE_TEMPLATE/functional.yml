@@ -1,0 +1,17 @@
+name: Gameplay interface issue
+description: Report reproducible selection, touch, win, layout or accessibility behavior.
+title: "[Interface]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Original pattern and input steps
+      description: No personal or account information.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, browser and viewport
+    validations:
+      required: true
