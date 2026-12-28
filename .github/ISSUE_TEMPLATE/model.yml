@@ -1,0 +1,16 @@
+name: Puzzle model discrepancy
+description: Report an incorrect cross mask, move state, hint minimum or undo.
+title: "[Model]: "
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Original level and independent expected parity or solution
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual board or hint result
+    validations:
+      required: true
