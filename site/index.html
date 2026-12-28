@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An original silent 4×4 glass bubble toggle puzzle with exact hints, undo and keyboard play.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/bubble-loom-arcade/">
+<link rel="stylesheet" href="./style.css?v=dcd350682649">
+<link rel="icon" href="./loom.svg?v=bf6577a06180" type="image/svg+xml">
+<title>Bubble Loom Arcade | A quiet glass puzzle</title>
+</head>
+<body>
+<a class="skip" href="#play-title">Skip to the puzzle</a>
+<header class="mast"><span class="mark">BL<span>◌</span></span><span>Silent play · glass folio</span><span>Arcade no. 01</span></header>
+<main>
+<section class="hero">
+<div><p class="kicker">Sixteen little lights. One quiet goal.</p><h1>Bubble<br><i>Loom</i><br>Arcade.</h1><p>A gentle glass-board puzzle. Touch a bubble and its adjoining neighbors change together. Find a path to a completely quiet board.</p></div>
+<img src="./loom.svg?v=bf6577a06180" alt="Original symbolic glass bubble plate on a deep midnight teal surface">
+</section>
+<p id="loading" role="status">Opening the local bubble folio…</p>
+<section id="load-error" hidden><p>Bubble folio unavailable.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<div class="bench-head"><div><p class="kicker">01 / choose a pattern</p><h2 id="play-title" tabindex="-1">Clear the glass.</h2></div><label>Pattern<select id="level"></select></label></div>
+<div class="panel">
+<section class="play" aria-label="Puzzle board">
+<div class="board-head"><span>4 × 4 / GLASS PLATE</span><span id="level-name"></span></div>
+<div class="board-frame">
+<div id="board" role="group" aria-label="Sixteen bubble puzzle cells" aria-describedby="guide"></div>
+</div>
+<p id="guide" class="small">Activate any cell to toggle itself and its orthogonal neighbors, including currently clear cells. Use arrows to move focus, Space or Enter to toggle, Home/End for row ends and Ctrl+Home/End for board ends.</p>
+<div class="legend"><span><i class="lit-example"></i> Bubble present</span><span><i class="clear-example"></i> Quiet cell</span><span><i class="hint-example"></i> Suggested cell</span></div>
+</section>
+<aside class="instrument">
+<p class="kicker">02 / your path</p><h2>Glass receipt.</h2><p id="level-description"></p>
+<div class="numbers"><div><strong id="moves">0</strong><span>Moves on path</span></div><div><strong id="remaining">—</strong><span>Bubbles present</span></div></div>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="win" class="win" hidden><span class="seal">✓</span><div><h3>Quiet board.</h3><p>All sixteen cells are clear. Undo or reset to play again.</p></div></div>
+<div class="actions"><button id="undo" class="secondary">Undo</button><button id="reset" class="secondary">Reset pattern</button><button id="hint">Find a hint</button></div>
+<p class="small" id="history-note"></p>
+<div class="hint-receipt" aria-label="Optional hint"><p class="kicker">03 / a little guidance</p><p id="hint-text" role="status" aria-live="polite">Request a hint for the exact minimum remaining moves and one suggested cell. No move will be played for you.</p></div>
+<p id="error" role="alert" hidden></p>
+</aside>
+</div>
+<section class="context"><p class="kicker">04 / how the loom works</p><h2>Each touch reverses its small cross.</h2><p>Double-toggle the same cell and its effect cancels. Three handcrafted starting patterns are solvable by construction. The optional hint searches every parity move mask on the sixteen-cell board and gives a deterministic minimum from the current position, not an automatic solution. The game is intentionally silent and untimed.</p><p>Conceptual inspiration: the official <a href="https://globalgamejam.org/news/thanks-making-ggj-2025-best-one-yet">Global Game Jam 2025 retrospective</a> confirms the Bubble theme. This is an independently authored puzzle, not a jam entry, participant adaptation, award or affiliation.</p></section>
+</section>
+</main>
+<footer>Bubble Loom Arcade · original silent puzzle · no accounts, payments, uploads or storage</footer>
+<script type="module" src="./app.mjs?v=87cdb2d90669"></script>
+</body>
+</html>
