@@ -59,6 +59,14 @@ activate a self + orthogonal cross
 
 The [model guide](docs/MODEL.md) gives the precise coordinate semantics, proof, tie rule, history cap and independently enumerated oracle. No external optimization service is used.
 
+## Verified hosted preview
+
+The first complete 28-file source snapshot ([177f027d207a2999bd53c1decc7977f1d79892b5](https://github.com/brajesh31-dev/bubble-loom-arcade/commit/177f027d207a2999bd53c1decc7977f1d79892b5)) passed the [Pages model/browser deployment gate](https://github.com/brajesh31-dev/bubble-loom-arcade/actions/runs/52401633920) and [CodeQL gate](https://github.com/brajesh31-dev/bubble-loom-arcade/actions/runs/52401633882). [Play the hosted preview](https://brajesh31-dev.github.io/bubble-loom-arcade/).
+
+Independent live browser checks confirmed Quiet Crossing opens with six bubbles and zero moves; requesting a hint recommends Row 2 Column 2 with an exact minimum of two without playing it. Activating that cell leaves five bubbles and one move; the next hint is Row 3 Column 3 with one move remaining. Activating it clears the plate in two moves, disables all sixteen cells and the Hint control, and displays the win state. Undo restores five bubbles and one move; Reset restores six and zero. Pearl Frame starts with twelve bubbles and zero moves, and its first hint gives four remaining moves and Row 1 Column 1 without applying a move.
+
+The repository's four inspected security alert lists had zero open alerts at this verification point. These checks are snapshot evidence, not a guarantee of future operation or security. The separate broad direct-byte audit of public routes and deployed custom 404 was deferred due to the environment's access boundary; the local loopback and hosted browser fixture evidence are distinct. This source preview does not grant a separate distribution license or publish any packages or releases.
+
 ## Theme context and maintenance
 
 The official [Global Game Jam 2025 retrospective](https://globalgamejam.org/news/thanks-making-ggj-2025-best-one-yet) confirms the broad Bubble theme. Bubble Loom Arcade is an independently authored puzzle inspired only by that word/theme, using general Boolean-toggle arithmetic. It is not a jam entry, participant adaptation, winner, award, official or affiliated project. No entrant games, participant code, art, recordings or other protected assets were used.
